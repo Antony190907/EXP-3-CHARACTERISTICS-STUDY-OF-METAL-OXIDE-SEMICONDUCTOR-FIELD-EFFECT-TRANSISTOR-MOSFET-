@@ -28,9 +28,13 @@ A MOSFET operates in three regions:
   1.	Cut-off region
   2.	Linear/Ohmic region
   3.	Saturation region
+  4.	
 **Cut-off Region:** The MOSFET is in cut-off when VGS < VT. The drain current is approximately zero.
+
 **Linear Region:** The MOSFET operates in the linear region when VGS > VT and VDS < (VGS − VT).
+
 **Saturation Region:** The MOSFET operates in saturation when VGS > VT and VDS ≥ (VGS − VT).
+
 Drain resistance is obtained from the slope of the drain characteristic:
 rd = dVDS / dID    (with VGS kept constant)
 # 4. CIRCUIT DIAGRAM:
