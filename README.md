@@ -14,13 +14,17 @@ To simulate the drain and transfer characteristics of a MOSFET using LTspice sof
 •	Voltage/current probes
 
 # 4. THEORY
-3.1 Transfer Characteristics
+
+**3.1 Transfer Characteristics**
 In MOSFET applications, the input signal is the gate-to-source voltage VGS and the output is the drain current ID. The ability of a MOSFET to amplify the signal is given by the output/input ratio called transconductance.
+
 **Transconductance:**
   gm = dID / dVGS    (with VDS kept constant)
   The transfer characteristic represents the relationship between ID and VGS for a constant VDS.
-3.2 Drain Characteristics
+  
+**3.2 Drain Characteristics**
 A MOSFET operates in three regions:
+
   1.	Cut-off region
   2.	Linear/Ohmic region
   3.	Saturation region
